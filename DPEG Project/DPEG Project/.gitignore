@@ -1,0 +1,21 @@
+# Salesforce DX
+.sfdx/
+.sf/
+
+# Node
+node_modules/
+npm-debug.log
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.idea/
+*.iml
+
+# Environment / credentials — NEVER commit
+.env
+.env.*

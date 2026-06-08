@@ -1,0 +1,18 @@
+# Standard ignores
+.forceignore
+
+# Non-Salesforce project directories - exclude from all deployments
+docs/
+scripts/
+
+# IDE and OS artifacts
+.vscode/
+.DS_Store
+*.swp
+*~
+
+# Node modules
+node_modules/
+
+# Scratch org config (not deployable metadata)
+config/

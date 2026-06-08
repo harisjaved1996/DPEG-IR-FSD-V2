@@ -1,0 +1,13 @@
+.sfdx/
+.sf/
+.localdevserver/
+node_modules/
+coverage/
+
+# Generated / third-party
+force-app/main/default/staticresources/**
+**/*-meta.xml
+
+# Claude artifacts
+.claude/agent-memory/
+docs/
